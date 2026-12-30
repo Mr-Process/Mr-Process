@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Jonathon Alexander Powell — Founder and Tech, NovaTerra Ventures LLC — Builds in Blood">
+  <defs>
+    <radialGradient id="glow" cx="80%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#8c0f22" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#3a0710" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0b0407" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5b6a"/>
+      <stop offset="55%" stop-color="#c3152d"/>
+      <stop offset="100%" stop-color="#c3152d"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1280" height="360" rx="0"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="#0b0407"/>
+    <rect width="1280" height="360" fill="url(#glow)"/>
+
+    <!-- vein network -->
+    <g>
+    <path d="M -20.0 32.7 C 33.4 32.7, 60.1 22.3, 113.5 22.3 C 168.9 22.3, 196.5 42.7, 251.9 42.7 C 289.9 42.7, 309.0 -6.3, 347.1 -6.3 C 409.9 -6.3, 441.3 13.4, 504.1 13.4 C 547.6 13.4, 569.3 72.3, 612.8 72.3 C 663.9 72.3, 689.4 59.6, 740.5 59.6 C 791.7 59.6, 817.3 43.8, 868.6 43.8 C 909.4 43.8, 929.8 43.5, 970.6 43.5 C 1034.4 43.5, 1066.3 34.5, 1130.1 34.5 C 1189.8 34.5, 1219.6 46.4, 1279.4 46.4 C 1317.4 46.4, 1336.4 53.3, 1374.5 53.3" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 89.2 C 25.6 89.2, 48.5 51.7, 94.1 51.7 C 157.8 51.7, 189.6 87.0, 253.3 87.0 C 312.3 87.0, 341.8 119.5, 400.8 119.5 C 459.7 119.5, 489.1 122.9, 548.0 122.9 C 596.6 122.9, 620.9 113.3, 669.6 113.3 C 719.8 113.3, 744.9 124.1, 795.1 124.1 C 859.3 124.1, 891.3 57.0, 955.5 57.0 C 995.8 57.0, 1016.0 66.6, 1056.3 66.6 C 1123.2 66.6, 1156.7 84.1, 1223.6 84.1 C 1279.6 84.1, 1307.7 73.3, 1363.7 73.3" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 133.5 C 28.3 133.5, 52.5 121.6, 100.9 121.6 C 155.6 121.6, 183.0 140.3, 237.7 140.3 C 302.6 140.3, 335.1 148.1, 400.0 148.1 C 465.7 148.1, 498.6 162.0, 564.3 162.0 C 632.0 162.0, 665.9 147.2, 733.6 147.2 C 774.8 147.2, 795.4 162.4, 836.7 162.4 C 903.5 162.4, 937.0 165.9, 1003.8 165.9 C 1058.0 165.9, 1085.1 150.6, 1139.4 150.6 C 1182.1 150.6, 1203.5 160.1, 1246.2 160.1 C 1300.6 160.1, 1327.8 116.3, 1382.1 116.3" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 167.8 C 43.3 167.8, 75.0 207.0, 138.3 207.0 C 177.1 207.0, 196.6 191.8, 235.4 191.8 C 284.5 191.8, 309.1 139.8, 358.2 139.8 C 403.6 139.8, 426.3 189.3, 471.7 189.3 C 535.7 189.3, 567.6 131.3, 631.6 131.3 C 687.2 131.3, 715.1 131.4, 770.7 131.4 C 829.7 131.4, 859.2 154.3, 918.2 154.3 C 982.4 154.3, 1014.5 206.2, 1078.7 206.2 C 1130.9 206.2, 1156.9 207.7, 1209.1 207.7 C 1255.0 207.7, 1278.0 133.9, 1323.9 133.9" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 229.5 C 17.0 229.5, 35.5 205.3, 72.5 205.3 C 121.6 205.3, 146.1 238.3, 195.1 238.3 C 236.1 238.3, 256.6 192.9, 297.6 192.9 C 361.4 192.9, 393.3 214.6, 457.1 214.6 C 523.7 214.6, 557.1 261.2, 623.8 261.2 C 671.8 261.2, 695.9 226.3, 744.0 226.3 C 796.6 226.3, 822.9 241.0, 875.6 241.0 C 930.6 241.0, 958.2 234.2, 1013.2 234.2 C 1069.1 234.2, 1097.0 264.7, 1152.8 264.7 C 1205.1 264.7, 1231.2 224.0, 1283.4 224.0 C 1342.5 224.0, 1372.0 208.5, 1431.0 208.5" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 267.8 C 47.3 267.8, 80.9 269.5, 148.2 269.5 C 201.8 269.5, 228.5 228.7, 282.1 228.7 C 331.4 228.7, 356.0 274.2, 405.3 274.2 C 442.0 274.2, 460.3 277.0, 496.9 277.0 C 553.1 277.0, 581.3 232.6, 637.5 232.6 C 693.6 232.6, 721.6 265.1, 777.7 265.1 C 835.4 265.1, 864.3 256.0, 922.0 256.0 C 980.6 256.0, 1010.0 286.8, 1068.6 286.8 C 1105.3 286.8, 1123.6 232.6, 1160.4 232.6 C 1218.0 232.6, 1246.8 304.8, 1304.4 304.8" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 313.0 C 30.6 313.0, 55.9 320.4, 106.5 320.4 C 152.7 320.4, 175.9 302.1, 222.1 302.1 C 268.1 302.1, 291.1 302.6, 337.1 302.6 C 392.2 302.6, 419.7 297.1, 474.8 297.1 C 522.8 297.1, 546.9 334.8, 594.9 334.8 C 631.8 334.8, 650.2 318.6, 687.1 318.6 C 746.6 318.6, 776.4 297.8, 835.9 297.8 C 879.0 297.8, 900.6 337.3, 943.7 337.3 C 987.4 337.3, 1009.2 288.0, 1052.8 288.0 C 1102.7 288.0, 1127.7 328.9, 1177.6 328.9 C 1216.9 328.9, 1236.5 298.8, 1275.8 298.8 C 1322.5 298.8, 1345.8 339.7, 1392.5 339.7" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -20.0 133.5 C 28.3 133.5, 52.5 121.6, 100.9 121.6 C 155.6 121.6, 183.0 140.3, 237.7 140.3 C 302.6 140.3, 335.1 148.1, 400.0 148.1 C 465.7 148.1, 498.6 162.0, 564.3 162.0 C 632.0 162.0, 665.9 147.2, 733.6 147.2 C 774.8 147.2, 795.4 162.4, 836.7 162.4 C 903.5 162.4, 937.0 165.9, 1003.8 165.9 C 1058.0 165.9, 1085.1 150.6, 1139.4 150.6 C 1182.1 150.6, 1203.5 160.1, 1246.2 160.1 C 1300.6 160.1, 1327.8 116.3, 1382.1 116.3" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.1" stroke-linecap="round" transform="translate(0 26) rotate(2 640 180)"/>
+    <path d="M -20.0 167.8 C 43.3 167.8, 75.0 207.0, 138.3 207.0 C 177.1 207.0, 196.6 191.8, 235.4 191.8 C 284.5 191.8, 309.1 139.8, 358.2 139.8 C 403.6 139.8, 426.3 189.3, 471.7 189.3 C 535.7 189.3, 567.6 131.3, 631.6 131.3 C 687.2 131.3, 715.1 131.4, 770.7 131.4 C 829.7 131.4, 859.2 154.3, 918.2 154.3 C 982.4 154.3, 1014.5 206.2, 1078.7 206.2 C 1130.9 206.2, 1156.9 207.7, 1209.1 207.7 C 1255.0 207.7, 1278.0 133.9, 1323.9 133.9" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.1" stroke-linecap="round" transform="translate(0 26) rotate(2 640 180)"/>
+    <path d="M -20.0 229.5 C 17.0 229.5, 35.5 205.3, 72.5 205.3 C 121.6 205.3, 146.1 238.3, 195.1 238.3 C 236.1 238.3, 256.6 192.9, 297.6 192.9 C 361.4 192.9, 393.3 214.6, 457.1 214.6 C 523.7 214.6, 557.1 261.2, 623.8 261.2 C 671.8 261.2, 695.9 226.3, 744.0 226.3 C 796.6 226.3, 822.9 241.0, 875.6 241.0 C 930.6 241.0, 958.2 234.2, 1013.2 234.2 C 1069.1 234.2, 1097.0 264.7, 1152.8 264.7 C 1205.1 264.7, 1231.2 224.0, 1283.4 224.0 C 1342.5 224.0, 1372.0 208.5, 1431.0 208.5" fill="none" stroke="#c3152d" stroke-opacity="0.30" stroke-width="1.1" stroke-linecap="round" transform="translate(0 26) rotate(2 640 180)"/>
+    </g>
+
+    <!-- pulse spine -->
+    <path d="M 72 292 H 260 l 14 -34 l 12 60 l 12 -88 l 12 62 l 10 -1 H 620" fill="none" stroke="#ff5b6a" stroke-opacity="0.85" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="72" cy="292" r="4.5" fill="#ff5b6a"/>
+    <circle cx="620" cy="292" r="4.5" fill="#ff5b6a"/>
+
+    <circle cx="96" cy="58" r="2" fill="#ff5b6a" fill-opacity="0.7"/>
+    <circle cx="402" cy="84" r="1.5" fill="#ff5b6a" fill-opacity="0.5"/>
+    <circle cx="760" cy="52" r="2" fill="#ff5b6a" fill-opacity="0.6"/>
+    <circle cx="1010" cy="300" r="1.8" fill="#ff5b6a" fill-opacity="0.5"/>
+    <circle cx="240" cy="318" r="1.5" fill="#ff5b6a" fill-opacity="0.45"/>
+    <circle cx="1160" cy="120" r="1.6" fill="#ff5b6a" fill-opacity="0.5"/>
+    <circle cx="620" cy="240" r="1.3" fill="#ff5b6a" fill-opacity="0.35"/>
+
+    <!-- top label -->
+    <text x="72" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3.2" fill="#b98a8f">NOVATERRA VENTURES LLC · EST. HOUSTON, TEXAS</text>
+
+    <!-- name -->
+    <text x="68" y="168" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="66" font-weight="700" letter-spacing="-0.5" fill="#f7ece9">Jonathon Alexander</text>
+    <text x="68" y="244" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif" font-size="66" font-weight="700" letter-spacing="-0.5" fill="#f7ece9">Powell</text>
+
+    <!-- subtitle -->
+    <text x="450" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="0.6" fill="#b98a8f">Founder and Tech</text>
+    <text x="450" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" letter-spacing="0.6" fill="#b98a8f">Builds in <tspan fill="#ff5b6a" font-weight="700">Blood</tspan></text>
+
+    <!-- droplet mark -->
+    <g transform="translate(1092 168)">
+      <path d="M 0 -104 C 40 -52 74 -14 74 26 A 74 74 0 0 1 -74 26 C -74 -14 -40 -52 0 -104 Z" fill="url(#drop)"/>
+      <path d="M 0 -104 C 40 -52 74 -14 74 26 A 74 74 0 0 1 2 100" fill="none" stroke="#0b0407" stroke-opacity="0.25" stroke-width="2"/>
+      <polyline points="-46,26 -22,26 -14,8 -4,48 6,4 16,34 22,26 46,26" fill="none" stroke="#0b0407" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="1092" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="6" fill="#b98a8f">BLOOD</text>
+
+    <!-- bottom rule -->
+    <rect x="0" y="352" width="1280" height="8" fill="url(#fade)"/>
+  </g>
+</svg>
